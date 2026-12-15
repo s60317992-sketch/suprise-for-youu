@@ -196,7 +196,7 @@
     <canvas id="canvas"></canvas>
     <div id="photoFrame" class="photo-frame">
       <!-- Keep her-photo.jpg in the same folder -->
-      <img id="targetPhoto" src="photo.jpg" alt="">
+      <img id="targetPhoto" src="photo.jpg.jpeg" alt="">
     </div>
   </div>
   <div id="caption" class="caption">Every little piece leads to you ✨</div>
