@@ -1,5 +1,5 @@
 # suprise-for-youu
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -196,7 +196,7 @@
     <canvas id="canvas"></canvas>
     <div id="photoFrame" class="photo-frame">
       <!-- Keep her-photo.jpg in the same folder -->
-      <img id="targetPhoto" src="photo.jpg.jpeg" alt="">
+      <img id="targetPhoto" src="photo.jpg.jpeg" alt="photo.jpg.jpeg">
     </div>
   </div>
   <div id="caption" class="caption">Every little piece leads to you ✨</div>
